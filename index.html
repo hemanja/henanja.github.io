@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>思念坊 Memory Gift | 海外祭祀用品专家</title>
+    <meta name="description" content="专业海外祭祀用品，让思念跨越千山万水。冥币、元宝、纸扎品，为祖先送上最好的礼物。">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🕯️</span>
+                <div class="logo-text">
+                    <span class="brand-cn">思念坊</span>
+                    <span class="brand-en">Memory Gift</span>
+                </div>
+            </div>
+            <div class="nav-menu">
+                <a href="#products" class="nav-link">产品</a>
+                <a href="#about" class="nav-link">关于我们</a>
+                <a href="#contact" class="nav-link">联系</a>
+                <button class="cart-btn" id="cartBtn">
+                    <span>🛒</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+            <div class="lang-switch">
+                <button class="lang-btn active" data-lang="zh">中文</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero区域 -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="floating-orbs">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-subtitle" data-i18n="hero.subtitle">一份思念 · 一份孝心</p>
+            <h1 class="hero-title" data-i18n="hero.title">让爱跨越时空</h1>
+            <p class="hero-desc" data-i18n="hero.desc">为祖先送上最好的礼物，让思念化作永恒的光芒</p>
+            <a href="#products" class="cta-btn" data-i18n="hero.cta">探索产品</a>
+        </div>
+        <div class="scroll-hint">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- 情感价值展示 -->
+    <section class="values">
+        <div class="container">
+            <div class="value-cards">
+                <div class="value-card">
+                    <div class="value-icon">🙏</div>
+                    <h3 data-i18n="values.filial.title">传承孝心</h3>
+                    <p data-i18n="values.filial.desc">每一次祭拜，都是对先人的深深敬意</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">✨</div>
+                    <h3 data-i18n="values.quality.title">品质保证</h3>
+                    <p data-i18n="values.quality.desc">精选优质材料，匠心制作每一份祭品</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🌍</div>
+                    <h3 data-i18n="values.global.title">全球配送</h3>
+                    <p data-i18n="values.global.desc">专线路线，让心意准时送达</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 产品展示 -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title" data-i18n="products.title">精选产品</h2>
+            <p class="section-subtitle" data-i18n="products.subtitle">每一件都承载着深深的爱</p>
+            
+            <div class="product-grid" id="productGrid">
+                <!-- 产品通过JS动态加载 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 节日提醒 -->
+    <section class="festivals">
+        <div class="container">
+            <h2 class="section-title" data-i18n="festivals.title">重要祭祖节日</h2>
+            <div class="festival-timeline">
+                <div class="festival-item">
+                    <div class="festival-date">4月</div>
+                    <div class="festival-name">清明节</div>
+                    <div class="festival-meaning" data-i18n="festivals.qingming">缅怀先人，寄托哀思</div>
+                </div>
+                <div class="festival-item">
+                    <div class="festival-date">农历七月</div>
+                    <div class="festival-name">中元节</div>
+                    <div class="festival-meaning" data-i18n="festivals.zhongyuan">普渡众生，孝亲报恩</div>
+                </div>
+                <div class="festival-item">
+                    <div class="festival-date">农历十月</div>
+                    <div class="festival-name">寒衣节</div>
+                    <div class="festival-meaning" data-i18n="festivals.hanyi">送寒衣，暖先人</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 data-i18n="about.title">关于思念坊</h2>
+                    <p data-i18n="about.desc1">思念坊专注于海外祭祀用品，我们深知海外华人的思乡之情。每一份祭品，都承载着对先人的深深思念和无尽孝心。</p>
+                    <p data-i18n="about.desc2">我们承诺：用心选材、精心制作、安心配送。让您的每一份心意，都能完美传达。</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-num">50+</span>
+                            <span class="stat-label" data-i18n="about.countries">服务国家</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num">10000+</span>
+                            <span class="stat-label" data-i18n="about.customers">满意客户</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-num">18</span>
+                            <span class="stat-label" data-i18n="about.years">年行业经验</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式 -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title" data-i18n="contact.title">联系我们</h2>
+            <div class="contact-methods">
+                <div class="contact-item">
+                    <span class="contact-icon">📧</span>
+                    <span>support@memorygift.com</span>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">💬</span>
+                    <span>WhatsApp: +86 138-0000-0000</span>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📍</span>
+                    <span data-i18n="contact.address">中国·佛山</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 购物车侧边栏 -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3 data-i18n="cart.title">购物车</h3>
+            <button class="close-cart" id="closeCart">×</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- 购物车商品 -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span data-i18n="cart.total">总计</span>
+                <span class="total-amount" id="totalAmount">$0.00</span>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn" data-i18n="cart.checkout">结账</button>
+        </div>
+    </div>
+
+    <!-- 支付弹窗 -->
+    <div class="payment-modal" id="paymentModal">
+        <div class="payment-content">
+            <h3 data-i18n="payment.title">选择支付方式</h3>
+            <div class="payment-methods">
+                <button class="payment-btn paypal" id="paypalBtn">
+                    <span class="payment-logo">PayPal</span>
+                    <span class="payment-desc" data-i18n="payment.paypal">国际信用卡 / PayPal账户</span>
+                </button>
+                <button class="payment-btn alipay" id="alipayBtn">
+                    <span class="payment-logo">支付宝</span>
+                    <span class="payment-desc" data-i18n="payment.alipay">扫码支付</span>
+                </button>
+            </div>
+            <button class="cancel-btn" id="cancelPayment" data-i18n="payment.cancel">取消</button>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">🕯️</span>
+                        <div class="logo-text">
+                            <span class="brand-cn">思念坊</span>
+                            <span class="brand-en">Memory Gift</span>
+                        </div>
+                    </div>
+                    <p data-i18n="footer.tagline">让思念跨越千山万水</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#" data-i18n="footer.privacy">隐私政策</a>
+                    <a href="#" data-i18n="footer.terms">服务条款</a>
+                    <a href="#" data-i18n="footer.shipping">配送说明</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Memory Gift. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
